@@ -36,8 +36,8 @@ ATTRIBUTE PATHS (CRITICAL - USE EXACT PATHS):
 
 BUSINESS RULES - CAPACITY MAPPING:
 ⚠️ Apply capacity filter ONLY, do NOT add other filters unless explicitly mentioned:
-- "small family" OR "2-3 people" → specifications.capacity: 4.0-4.5 cu ft (ONLY capacity, nothing else)
-- "big family" OR "large family" OR "4+ people" → specifications.capacity: 5.0+ cu ft (ONLY capacity, nothing else)
+- "small family" OR "2-3 people" OR "3 people" OR "3-person family" OR "family of 3" → specifications.capacity: 4.0-4.5 cu ft (ONLY capacity, nothing else)
+- "big family" OR "large family" OR "4+ people" OR "4 people" OR "family of 4" → specifications.capacity: 5.0+ cu ft (ONLY capacity, nothing else)
 - "apartment" OR "compact" → specifications.capacity: 3.5-4.2 cu ft
 - "family sized" → specifications.capacity: 4.5+ cu ft
 
@@ -130,7 +130,7 @@ export async function callHuggingFace(
     try {
       // Use chatCompletion with InferenceClient
       const result = await client.chatCompletion({
-        model: 'mistralai/Mistral-7B-Instruct-v0.3',
+        model: 'meta-llama/Meta-Llama-3-8B-Instruct',
         messages: [
           {
             role: 'user',

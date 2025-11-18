@@ -129,7 +129,7 @@ export const availableFilters: AvailableFilter[] = [
     displayName: 'WiFi Enabled',
     valueType: 'SINGLE',
     operator: 'AND',
-    entries: [{ value: 'true', displayValue: 'Yes', count: 24 }],
+    entries: [{ value: 'true', displayValue: 'Yes', count: 17 }],
   },
 
   {
@@ -138,7 +138,7 @@ export const availableFilters: AvailableFilter[] = [
     displayName: 'Smart Diagnosis',
     valueType: 'SINGLE',
     operator: 'AND',
-    entries: [{ value: 'true', displayValue: 'Yes', count: 25 }],
+    entries: [{ value: 'true', displayValue: 'Yes', count: 21 }],
   },
 
   {
@@ -156,7 +156,7 @@ export const availableFilters: AvailableFilter[] = [
     displayName: 'Allergen Cycle',
     valueType: 'SINGLE',
     operator: 'AND',
-    entries: [{ value: 'true', displayValue: 'Yes', count: 28 }],
+    entries: [{ value: 'true', displayValue: 'Yes', count: 24 }],
   },
 
   {
@@ -165,7 +165,7 @@ export const availableFilters: AvailableFilter[] = [
     displayName: 'Sanitize Cycle',
     valueType: 'SINGLE',
     operator: 'AND',
-    entries: [{ value: 'true', displayValue: 'Yes', count: 32 }],
+    entries: [{ value: 'true', displayValue: 'Yes', count: 25 }],
   },
 
   {
@@ -174,7 +174,7 @@ export const availableFilters: AvailableFilter[] = [
     displayName: 'Energy Star Certified',
     valueType: 'SINGLE',
     operator: 'AND',
-    entries: [{ value: 'true', displayValue: 'Yes', count: 35 }],
+    entries: [{ value: 'true', displayValue: 'Yes', count: 37 }],
   },
 
   {
@@ -183,7 +183,7 @@ export const availableFilters: AvailableFilter[] = [
     displayName: 'Stainless Steel Drum',
     valueType: 'SINGLE',
     operator: 'AND',
-    entries: [{ value: 'true', displayValue: 'Yes', count: 32 }],
+    entries: [{ value: 'true', displayValue: 'Yes', count: 30 }],
   },
 
   {
@@ -192,6 +192,6 @@ export const availableFilters: AvailableFilter[] = [
     displayName: 'Direct Drive Motor',
     valueType: 'SINGLE',
     operator: 'AND',
-    entries: [{ value: 'true', displayValue: 'Yes', count: 28 }],
+    entries: [{ value: 'true', displayValue: 'Yes', count: 27 }],
   },
 ];

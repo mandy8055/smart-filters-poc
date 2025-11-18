@@ -157,7 +157,23 @@ function applyFilters(products: Product[], filters: AppliedFilters): Product[] {
   return products.filter((product) => {
     // Apply range filters
     for (const [attribute, range] of filters.rangeFilters) {
-      const value = getNestedValue(product, attribute);
+      // Special-case price: products store price as product.price.displayPrice.amount
+      let value = getNestedValue(product, attribute);
+
+      // If attribute is 'price' or value looks like a price object, read the numeric amount
+      if (
+        attribute === 'price' ||
+        (value && typeof value === 'object' && value.displayPrice)
+      ) {
+        const priceObj = getNestedValue(product, 'price');
+        value = priceObj?.displayPrice?.amount;
+      }
+
+      // Coerce numeric strings to numbers (e.g. "800")
+      if (typeof value === 'string') {
+        const num = parseFloat(value.replace(/[^0-9.]/g, ''));
+        value = Number.isFinite(num) ? num : value;
+      }
 
       if (typeof value !== 'number') continue;
 
